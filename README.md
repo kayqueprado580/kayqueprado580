@@ -19,10 +19,6 @@
     <img align="center" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg">
 </div>
 
-### Portfólio Digital: 
-  * <a href="http://kayqueprado.com.br/" target="blank" style="underline-none">kayqueprado.com.br</a>
-## 
-
 <div>
     <a href="mailto:kayqueprado2013@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
     <a href="https://www.linkedin.com/in/kayque-p-584669116/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
